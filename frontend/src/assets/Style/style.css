@@ -1,0 +1,114 @@
+
+
+.active{
+background-color: #ffc732;
+padding: 7px;
+
+}
+
+#topmenu li button{
+
+
+padding: 8px;
+
+background-color: #ffa632;
+border-radius: 5px;
+color:#FFF;
+font-size: 12px;
+}
+
+/*.dropdown {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .dropdown ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #464543;
+    border: 1px solid #ccc;
+    padding: 10px;
+    list-style: none;
+    min-width: 150px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    color: black;
+    z-index: 1000;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  .dropdown ul li {
+    padding: 8px 12px;
+  }
+  
+  .dropdown ul li a {
+    text-decoration: none;
+    color: black;
+    display: block;
+  }
+  
+  .dropdown ul li:hover {
+    background-color: #ffc732
+  }
+  
+  .dropdown:hover > ul {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+  }
+  
+  .dropdown .dropdown {
+    position: relative;
+  }
+  
+  .dropdown .dropdown ul {
+    top: 0;
+    left: 100%;
+    background: white;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  .dropdown .dropdown:hover > ul {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+  }*/
+
+
+  #hero-carousel {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+  }
+
+  .carousel-item {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+  
+  }
+
+  .carousel-item.active {
+    opacity: 1;
+  }
+
+  @keyframes slide {
+    0% { opacity: 1; transform: translateX(0); }
+    20% { opacity: 1; transform: translateX(0); }
+    25% { opacity: 1; transform: translateX(-100%); }
+    100% { opacity: 1; transform: translateX(-100%); }
+  }
+
+  
+
+  
+  
